@@ -1,6 +1,6 @@
 # Capstone Project: Make the Computer Draw a Box
 
-**Name:** ______________________  **Roll No.:** 2501730165  
+**Name:** Nihal Singh **Roll No.:** 2501730165  
 **Personal number K = 65**  
 Course: Nand to Tetris – I, School of Engineering & Technology, K.R. Mangalam University
 
@@ -35,4 +35,6 @@ Course: Nand to Tetris – I, School of Engineering & Technology, K.R. Mangalam 
 **Screenshot of the box in the CPU Emulator:** *(insert)*
 
 ## 5. One mistake and fix
-*(Write your own. Example: I first moved to the next row with `addr = addr + 1` instead of `+ 32`, so the box was drawn as a slanted line. A row is 32 words, so I changed it to `M=M+D` with D = 32.)*
+*Initially, I made a mistake while calculating the starting screen memory address. I used an incorrect address, which caused the box to appear at the wrong position on the screen.
+
+**Fix:** I corrected the starting address using the formula `SCREEN + (32 × K)`. Since K = 65, the correct starting address is `16384 + (32 × 65) = 18464`. After correcting the address, the box appeared at the intended row.*
